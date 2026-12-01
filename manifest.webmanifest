@@ -1,0 +1,16 @@
+{
+  "name": "S웨딩 당직 매뉴얼 체크리스트",
+  "short_name": "당직 체크",
+  "description": "사무실 도착부터 마감·퇴근까지, 계절별 안내가 바뀌는 S웨딩 당직 체크리스트.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f2ec",
+  "theme_color": "#f5f2ec",
+  "lang": "ko",
+  "icons": [
+    { "src": "assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
